@@ -1,0 +1,15 @@
+{
+  "timezone": "Asia/Kolkata",
+  "start": "2007-01-01",
+  "dev_end": "2017-10-31",
+  "validation_end": "2022-09-30",
+  "test_end": "2026-09-30",
+  "initial_account_inr": [
+    300000,
+    500000,
+    1000000,
+    2000000
+  ],
+  "primary_account_inr": 1000000,
+  "root_seed": 241217
+}

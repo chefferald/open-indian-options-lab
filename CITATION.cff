@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and the exact revision used in your research."
+type: software
+title: "Open Indian Options Lab"
+authors:
+  - name: "Open Indian Options Lab contributors"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/chefferald/open-indian-options-lab"
+keywords:
+  - backtesting
+  - options
+  - reproducibility
+  - quantitative finance
